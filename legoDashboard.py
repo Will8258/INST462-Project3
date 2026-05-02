@@ -581,6 +581,9 @@ app = dash.Dash(
     title="LEGO Explorer",
 )
 
+# Expose the Flask server for Gunicorn
+server = app.server
+
 app.layout = html.Div([
     dcc.Location(id="url", refresh=False),
     html.Div(id="page-content"),
