@@ -1,0 +1,124 @@
+# 🧱 LEGO Explorer Dashboard
+
+A multi-page interactive dashboard built with Dash and Plotly to explore how the LEGO company has evolved over the decades. Visualize trends in set releases, theme popularity, part complexity, and color diversity.
+
+## 📋 Prerequisites
+
+- Python 3.7 or higher
+- pip (Python package installer)
+
+## 🚀 Installation
+
+1. **Install required Python packages:**
+
+```bash
+pip install dash plotly pandas numpy dash-bootstrap-components
+```
+
+Or if you prefer using a requirements file:
+
+```bash
+pip install -r requirements.txt
+```
+
+## 📊 Data Setup
+
+This dashboard requires the LEGO Database from Kaggle.
+
+1. **Download the dataset:**
+   - Visit: https://www.kaggle.com/datasets/rtatman/lego-database
+   - Download the dataset (you may need to create a free Kaggle account)
+
+2. **Extract the CSV files:**
+   - Create a folder named `legos/` in the same directory as `legoDashboard.py`
+   - Extract the following CSV files into the `legos/` folder:
+     - `sets.csv` - Information about LEGO sets
+     - `themes.csv` - Theme categories and hierarchies
+     - `colors.csv` - LEGO color palette data
+     - `inventories.csv` - Inventory information
+
+Your directory structure should look like:
+```
+your-project-folder/
+├── legoDashboard.py
+├── README.md
+└── legos/
+    ├── sets.csv
+    ├── themes.csv
+    ├── colors.csv
+    └── inventories.csv
+```
+
+## ▶️ Running the Dashboard
+
+1. **Navigate to the project directory:**
+
+```bash
+cd path/to/your-project-folder
+```
+
+2. **Run the application:**
+
+```bash
+python legoDashboard.py
+```
+
+3. **Open your browser:**
+   - The dashboard will start on http://127.0.0.1:8050
+   - Open this URL in your web browser
+   - You should see the LEGO Explorer homepage
+
+## 🎨 Dashboard Features
+
+The dashboard includes multiple pages:
+
+- **HOME** - Landing page with overview and navigation
+- **GROWTH (Experience 1)** - Explore LEGO's product expansion over 70+ years
+- **THEMES (Experience 2)** - Theme landscape and evolution over time
+- **PARTS (Experience 3)** - Color diversity and set complexity analysis
+- **FILTERS** - Interactive filtering by year range, themes, and metrics
+- **RAW DATA** - Searchable table of all LEGO sets
+
+## 🎯 Navigation
+
+- Use the navigation buttons on each page to explore different experiences
+- A fixed navigation bar at the bottom allows quick access to all pages
+- Filter and search functionality available on dedicated pages
+
+## ⚠️ Troubleshooting
+
+**"Data not found" warning:**
+- Make sure the `legos/` folder exists in the same directory as the script
+- Verify all four required CSV files are present
+- Check that file names match exactly (case-sensitive on some systems)
+
+**Import errors:**
+- Run `pip install dash plotly pandas numpy dash-bootstrap-components` again
+- Make sure you're using Python 3.7+
+
+**Port already in use:**
+- If port 8050 is busy, you can modify the last line in `legoDashboard.py`:
+  ```python
+  app.run(debug=True, port=8051)  # Use a different port
+  ```
+
+## 🛠️ Technical Details
+
+- **Framework:** Dash (by Plotly)
+- **Visualization:** Plotly Express & Plotly Graph Objects
+- **Styling:** Custom dark theme with LEGO-inspired yellow accents
+- **Data Processing:** Pandas & NumPy
+
+## 📝 Notes
+
+- The dashboard runs in debug mode by default, which enables hot-reloading during development
+- Data is pre-processed on startup for optimal performance
+- All visualizations use a custom dark theme with LEGO brand colors
+
+## 📄 License
+
+This project uses publicly available LEGO dataset from Kaggle. Please review Kaggle's terms of use for the dataset.
+
+---
+
+**Enjoy exploring the LEGO universe! 🧱✨**
